@@ -1,6 +1,6 @@
 # Public Analysis Code: Autotetraploid Pangenome Evolution and Endangerment Mechanisms of *Schizothorax davidi*
 
-This directory provides the curated, fully documented analysis scripts accompanying the manuscript submitted to *Journal of Genetics and Genomics* (JGG). All personal filesystem paths have been replaced with portable environment variables (`PGCORE_ROOT`, `RAW_INPUT_DIR`, and `OUT_FIG_DIR`), and every module is organized to match the workflow of the five Results subsections, main figures (`Fig. 1D` and `Figs. 2–6`), supplementary figures (`Figs. S1–S8`), and supplementary tables (`Tables S1–S13`).
+This directory provides the curated, fully documented analysis scripts accompanying the manuscript submitted to *Journal of Genetics and Genomics* (JGG). All personal filesystem paths have been replaced with portable environment variables (`PGCORE_ROOT`, `RAW_INPUT_DIR`, and `OUT_FIG_DIR`), and every module is organized to match the workflow of the five Results subsections, main figures, supplementary figures, and supplementary tables.
 
 ---
 
